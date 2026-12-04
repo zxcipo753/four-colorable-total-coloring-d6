@@ -1,0 +1,6 @@
+120 spoke permutations screened; 10 avoid aligned spokes.
+100 distinct-target and 40 shared-target ordered layouts passed.
+All edge incidences, exterior palettes, blanks and printed rows passed.
+Edge-disjoint second rims checked at orders 7 and 9: {7: 23, 9: 1553}
+All proper subsets of possible chords checked at orders 5, 7, 9 and 11.
+48 independently paired odd squares at orders 7 through 101 passed.
