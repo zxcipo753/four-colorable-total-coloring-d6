@@ -1,4 +1,43 @@
 Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679
+Frozen Lean manifest SHA-256 7f4d9cab50923eb75735a3e4497ff4ede7df87016f381905f61074f5c21bfbcf
+Source inventory contains 126 project modules.
+120 spoke permutations screened; 10 avoid aligned spokes.
+100 distinct-target and 40 shared-target ordered layouts passed.
+All edge incidences, exterior palettes, blanks and printed rows passed.
+Edge-disjoint second rims checked at orders 7 and 9: {7: 23, 9: 1553}
+All proper subsets of possible chords checked at orders 5, 7, 9 and 11.
+48 independently paired odd squares at orders 7 through 101 passed.
+Rebuilding from copied source in an empty project object directory.
+Elaborated Closure.FirstTarget
+'PlanarTotal.Closure.firstTarget_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated Forks
+'FourColorableTotal.Forks.sharedOne' does not depend on any axioms
+'FourColorableTotal.Forks.sharedTwo' does not depend on any axioms
+'FourColorableTotal.Forks.separateTargets' does not depend on any axioms
+Elaborated Closure.Chains
+'PlanarTotal.Closure.Chains.boundary_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.Closure.Chains.boundary_doubleCone' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated Closure.Audit.TargetScope
+'PlanarTotal.Closure.Audit.totalIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.Closure.Audit.totalChromaticBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.Closure.Audit.subdivisionIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.Closure.Audit.maxDegreeIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.Closure.Audit.targetIffTextbook' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated Closure.Explosion
+'PlanarTotal.Closure.Chains.fillsOfDeleteExplode' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated Closure.Audit.ScopeExamples
+'PlanarTotal.Closure.Audit.Examples.branchDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.Closure.Audit.Examples.allPairs' depends on axioms: [propext, Quot.sound]
+'PlanarTotal.Closure.Audit.Examples.subdividedFiveScope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.Closure.Audit.Examples.completeSixContains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.Closure.Audit.Examples.oneEdgeNeedsThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated Closure.Carriers
+'PlanarTotal.Closure.Chains.existsCarrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated Closure.ListPeeling
+'PlanarTotal.Closure.Lists.surplusOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.Closure.Lists.fromCore' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated General
 'FourColorableTotal.wholeComponent' depends on axioms: [propext, Quot.sound]
 'FourColorableTotal.fourthStep' depends on axioms: [propext, Classical.choice, Quot.sound]
 'FourColorableTotal.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -6,8 +45,465 @@ Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d
 'FourColorableTotal.slots' depends on axioms: [propext, Classical.choice, Quot.sound]
 'FourColorableTotal.capacity' depends on axioms: [propext, Quot.sound]
 'FourColorableTotal.unionBound' depends on axioms: [propext, Classical.choice, Quot.sound]
-'FourColorableTotal.Forks.sharedOne' does not depend on any axioms
-'FourColorableTotal.Forks.sharedTwo' does not depend on any axioms
-'FourColorableTotal.Forks.separateTargets' does not depend on any axioms
-Kernel replay passed for 2 modules and 10 declarations.
-Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679
+Elaborated Closure.Colourful
+'PlanarTotal.Closure.Chains.colourfulFace' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated Closure.ListCore
+'PlanarTotal.Closure.Lists.fromUniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated Closure.PentagonContacts
+'PlanarTotal.Closure.PentagonContacts.privateSite' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated Closure.ResidualPalette
+'PlanarTotal.Closure.Residual.listDegrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.Closure.Residual.eightFromListed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated Closure.CycleCore
+'PlanarTotal.Closure.Lists.Rim.linkedCore' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated MaximalKempe
+'PlanarTotal.MaximalKempe.noCommonMissing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.MaximalKempe.blankConnected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.MaximalKempe.twoBlankTargets' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated Closure.RimLists
+'PlanarTotal.Closure.Lists.Rim.listCore' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated OddRimGap
+'PlanarTotal.OddRimGap.subdivision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.OddRimGap.safeSite' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated PortSelection
+'PlanarTotal.PortSelection.reverseTrace' depends on axioms: [propext]
+'PlanarTotal.PortSelection.traceIrreflexive' depends on axioms: [propext]
+'PlanarTotal.PortSelection.terminalPartnerUnique' depends on axioms: [propext]
+'PlanarTotal.PortSelection.normalize' depends on axioms: [propext]
+'PlanarTotal.PortSelection.noSelf' depends on axioms: [propext]
+'PlanarTotal.PortSelection.solveNetwork' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated Closure.LineRim
+'PlanarTotal.Closure.Residual.extraEdgeCore' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated Closure.PureRim
+'PlanarTotal.Closure.Residual.pureRimLists' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated Pentagon
+'PlanarTotal.Pentagon.markPentagon' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated CirclePorts
+'PlanarTotal.CirclePorts.tagRules' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.CirclePorts.uniqueDouble' does not depend on any axioms
+'PlanarTotal.CirclePorts.genuineMatching' does not depend on any axioms
+'PlanarTotal.CirclePorts.selectedOneWire' does not depend on any axioms
+'PlanarTotal.CirclePorts.addFreeWires' does not depend on any axioms
+Elaborated Closure.ConnectedResidual
+'PlanarTotal.Closure.Residual.connectedListed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated Propagation
+'PlanarTotal.Propagation.colourPath' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.Propagation.noColouring_iff_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated Replacement
+'TriangleFreeTotal.Region.noGain' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated Closure.Residual
+'PlanarTotal.Closure.Residual.residualListed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.Closure.Residual.eightFromMarks' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated Simultaneous
+'PlanarTotal.Simultaneous.extend_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated SaturatedRing
+'PlanarTotal.SaturatedRing.saturatedRing' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated Closure.MarkedPartial
+'PlanarTotal.Closure.Residual.eightFromRotated' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated SubcubicDensity
+'PlanarTotal.SubcubicDensity.minimumExplosion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.SubcubicDensity.potentialAfterExplosion' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated Closure.Assembly
+'PlanarTotal.Closure.totalOfAssignments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.Closure.firstTargetOfAssignments' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated TriangleRefill
+'PlanarTotal.TriangleRefill.triangleTest' does not depend on any axioms
+'PlanarTotal.TriangleRefill.survivorTriangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.TriangleRefill.refillTriangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated DenseWindow
+'PlanarTotal.DenseWindow.oneOfFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.DenseWindow.hitsEveryCover' depends on axioms: [propext, Quot.sound]
+'PlanarTotal.DenseWindow.uncoveredRimEdge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.DenseWindow.windowAlongWord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.DenseWindow.circularSlotsInjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated Closure.GraphFilling
+'PlanarTotal.Closure.GraphFilling.subcubicFills' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated UtilityMinor
+'PlanarTotal.UtilityMinor.branchSets' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated ExteriorKempe
+'PlanarTotal.ExteriorKempe.oddEscape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.ExteriorKempe.firstHit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.ExteriorKempe.classMass_eq_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.ExteriorKempe.switchCounts' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated RimRotation
+'PlanarTotal.RimRotation.realizeRotation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated Closure.Transversal
+'PlanarTotal.Closure.Transversal.densityTransversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated SelectedRim
+'PlanarTotal.SelectedRim.selectedRim' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated Closure.PartDensity
+'PlanarTotal.Closure.PartDensity.everyUnion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.Closure.PartDensity.controlsTransversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated RotateBlank
+'PlanarTotal.RotateBlank.rotateFrame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.RotateBlank.rotateBlank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.RotateBlank.rotateFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated Closure.FiveLinks
+'PlanarTotal.Closure.FiveLinks.subdivisionOfChecked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.Closure.FiveLinks.fiveSpokes_forceGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated Closure.OptionDirections
+'PlanarTotal.Closure.OptionDirections.controlsExist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.Closure.OptionDirections.optionTransversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated GroupBudget
+'FourColorableTotal.Density.chargeTransversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated ContactSpacing
+'PlanarTotal.ContactSpacing.neighbours' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.ContactSpacing.distanceTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.ContactSpacing.separatedContacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated DisjointRims
+'PlanarTotal.DisjointRims.missingEndOnRim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.DisjointRims.uniqueMissing' depends on axioms: [propext, Quot.sound]
+'PlanarTotal.DisjointRims.equalPairBlank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.DisjointRims.constructFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated Closure.SpokeGeometry
+'PlanarTotal.Closure.FiveLinks.actualFiveSpokes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.Closure.FiveLinks.fullLinkTargetLength' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated Closure.SelectionNetwork
+'PlanarTotal.Closure.SelectionNetwork.traceOptionUnique' depends on axioms: [propext]
+'PlanarTotal.Closure.SelectionNetwork.selectAndSolve' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated Closure.DoubleExclusions
+'PlanarTotal.Closure.OptionDirections.Exclusions.twoInPart' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated BlankAssignments
+'PlanarTotal.BlankAssignments.localAssignment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.BlankAssignments.specifiedFrames' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.BlankAssignments.allBlankFrames' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated Slots
+Elaborated Closure.FullDirections
+'PlanarTotal.Closure.fullContactTargetLength' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.Closure.fullDirectionTarget' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated FiveGroup
+Elaborated RankedFrames
+'PlanarTotal.RankedFrames.extremum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.RankedFrames.exactFrames' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated Closure.PhysicalOptions
+'PlanarTotal.Closure.OptionDirections.physicalGeometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.Closure.OptionDirections.physicalTransversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated GroupedSlots
+'FourColorableTotal.Density.collect' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated Closure.FullPentagon
+'PlanarTotal.Closure.OptionDirections.classifyFullPentagon' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated Closure.TerminalRoutes
+'PlanarTotal.Closure.SelectionNetwork.Ports.partnerUnique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.Closure.SelectionNetwork.Ports.covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated TrianglePivot
+'PlanarTotal.TrianglePivot.pivotEdge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.TrianglePivot.pivotDecreases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.TrianglePivot.pivotObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.TrianglePivot.swapDecreases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.TrianglePivot.swapObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.TrianglePivot.sharedSiteSwap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.TrianglePivot.dropAtBlank' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated RetagRotation
+'PlanarTotal.RetagRotation.completeRotation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated Closure.PhysicalNetwork
+'PlanarTotal.Closure.SelectionNetwork.Ports.localRoutes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.Closure.SelectionNetwork.Ports.selectPhysical' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated MarkedRotations
+'PlanarTotal.MarkedRotations.realizeChoices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.MarkedRotations.eightFromRimChoices' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated TriangleIsolation
+'PlanarTotal.TriangleIsolation.isolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.TriangleIsolation.exteriorAtEverySite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.TriangleIsolation.isolatedExtremum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated GenuineLinks
+'PlanarTotal.GenuineLinks.exposeEnds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.GenuineLinks.exposeSites' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.GenuineLinks.offEveryRim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.GenuineLinks.gainsEarlier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.GenuineLinks.rankedLink' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.GenuineLinks.contactBlocksLink' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated KempeTransport
+'PlanarTotal.KempeTransport.strictDescent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.KempeTransport.validTransport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.KempeTransport.cutTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.KempeTransport.preparedGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.KempeTransport.sourceVanishes' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated RimEscape
+'PlanarTotal.RimEscape.escapeSite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.RimEscape.release' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.RimEscape.singletonGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated Closure.RimContacts
+'PlanarTotal.Closure.RimContacts.sameCircle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.Closure.RimContacts.nearbyCircle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.Closure.RimContacts.doubleAtSite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.Closure.RimContacts.oneDouble' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.Closure.RimContacts.windowNoLink' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated CleanTransport
+Elaborated BalancedEscape
+'PlanarTotal.BalancedEscape.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.BalancedEscape.atMissingEnd' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated Closure.SingleFamily
+'PlanarTotal.Closure.SingleFamily.rims' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated PreparedRims
+'PlanarTotal.PreparedRims.prepare' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated LinkConcentration
+'PlanarTotal.LinkConcentration.adjacentTargets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.LinkConcentration.concentrated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.LinkConcentration.noAligned' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated Closure.FamilyWindows
+'PlanarTotal.Closure.SingleFamily.touchUnique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.Closure.SingleFamily.exclusions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.Closure.SingleFamily.toDoubleWindows' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated ProtectedTriangles
+'PlanarTotal.ProtectedTriangles.noEarlier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.ProtectedTriangles.rankedFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated RotationSupport
+Elaborated TriangleInsertion
+'PlanarTotal.TriangleInsertion.oneBanPerHue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.TriangleInsertion.twoDoublePlacements' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.TriangleInsertion.blockedSingle' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated Closure.FamilyPentagon
+'PlanarTotal.Closure.SingleFamily.fullAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.Closure.SingleFamily.densityAndTransversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated Closure.WindowSelection
+'PlanarTotal.Closure.WindowSelection.groupOwner' depends on axioms: [propext, Quot.sound]
+'PlanarTotal.Closure.WindowSelection.exclusions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.Closure.WindowSelection.avoidsIssued' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated RotationCompanion
+Elaborated DoubleReinsertion
+'PlanarTotal.DoubleReinsertion.positions' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated SubfamilyMarks
+'PlanarTotal.SubfamilyMarks.allCompatible' depends on axioms: [propext, Quot.sound]
+'PlanarTotal.SubfamilyMarks.setPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.SubfamilyMarks.extendDouble' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated Closure.IncidenceTable
+'PlanarTotal.Closure.SingleFamily.combinedMatching' does not depend on any axioms
+'PlanarTotal.Closure.SingleFamily.Table.ports' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.Closure.SingleFamily.Table.hasSingleWires' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.Closure.SingleFamily.Table.selectAndActivate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated Closure.PentagonSelection
+'PlanarTotal.Closure.PentagonSelection.oneInHue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.Closure.PentagonSelection.unlikeUnoccupied' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated Closure.WindowOccupancy
+'PlanarTotal.Closure.WindowSelection.uniqueOccupation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.Closure.WindowSelection.unoccupiedEdge' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated MinimalFamily
+'PlanarTotal.MinimalFamily.chooseMinimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.MinimalFamily.reinsert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.MinimalFamily.twoFreeSites' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated NearDirections
+'TriangleFreeTotal.nearReceiver' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated SimultaneousRims
+'FourColorableTotal.Rotation.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated Closure.ActualIncidence
+'PlanarTotal.Closure.SingleFamily.incidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.Closure.SingleFamily.actualTable' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated DoubleContacts
+'PlanarTotal.DoubleContacts.dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated PhysicalSlots
+Elaborated Closure.CanonicalSelection
+'PlanarTotal.Closure.SingleFamily.compatibleTags' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.Closure.SingleFamily.selectActual' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated DoubleContactReduction
+'PlanarTotal.DoubleContactReduction.insertFirst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.DoubleContactReduction.disjointDoubles' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated RimModels
+Elaborated Closure.AuxiliaryPrograms
+'PlanarTotal.Closure.AuxiliaryPrograms.matching' depends on axioms: [propext]
+'PlanarTotal.Closure.AuxiliaryPrograms.oneWire' depends on axioms: [propext]
+'PlanarTotal.Closure.AuxiliaryPrograms.preserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.Closure.AuxiliaryPrograms.freePosition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.Closure.AuxiliaryPrograms.selectPrograms' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated PentagonIndices
+Elaborated CriticalFamily
+'PlanarTotal.CriticalFamily.ofNoEight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.CriticalFamily.firstTargetOfExclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated PreparedGeneral
+'FourColorableTotal.PreparedRims.prepare' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated LocalModel
+Elaborated Closure.DoublePlan
+'PlanarTotal.Closure.DoublePlan.freeNear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.Closure.DoublePlan.disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated SingleInsertion
+Elaborated ProtectedGeneral
+'FourColorableTotal.ProtectedTriangles.noEarlier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourColorableTotal.ProtectedTriangles.rankedFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated SpokeTables.Shapes
+Elaborated ForkSubstitution
+'TriangleFreeTotal.LocalModel.violatesMaximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated CriticalGeneral
+'FourColorableTotal.Critical.ofNoEight' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated CriticalPrograms
+'PlanarTotal.CriticalPrograms.disjointPlan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.CriticalPrograms.plans' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated Closure.PentagonPlan
+'PlanarTotal.Closure.PentagonPlan.plan' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated Closure.DensePlan
+'PlanarTotal.Closure.DensePlan.certifiedWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.Closure.DensePlan.plan' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated DirectionSupport
+Elaborated PhysicalReadout
+'PlanarTotal.PhysicalReadout.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.PhysicalReadout.compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated Closure.SparseGap
+'PlanarTotal.Closure.SparseGap.ofSparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated SpokeTables.F55Row00
+Elaborated ProfileMotion
+Elaborated PentagonSupport
+'FourColorableTotal.Support.pentagonSupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated Closure.SparsePlan
+'PlanarTotal.Closure.SparsePlan.plan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.Closure.SparsePlan.touching' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated Reindex
+Elaborated CriticalSelection
+'PlanarTotal.CriticalSelection.plan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.CriticalSelection.select' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.CriticalSelection.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.CriticalSelection.sameEnd' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated SharedPatterns
+'FourColorableTotal.Shared.patterns' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated RealizeCharts
+Elaborated Closure.PhysicalPins
+'PlanarTotal.Closure.PhysicalPins.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated EightTotal
+'PlanarTotal.EightTotal.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.EightTotal.firstTarget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.EightTotal.eightTotalOfFourColourable' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated Closure.Audit.VerifiedConclusion
+'PlanarTotal.Closure.Audit.eightOnTotalGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarTotal.Closure.Audit.subdividedFiveTotal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated SharedRecolour
+'FourColorableTotal.Shared.shared' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated PentagonDestination
+'FourColorableTotal.Pentagons.splitPentagons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourColorableTotal.Pentagons.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated PhysicalDensity
+'FourColorableTotal.physicalDensity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated GeneralEight
+'FourColorableTotal.eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elaborated FourColourScope
+'FourColorableTotal.vertexPaletteIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourColorableTotal.totalEight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourColorableTotal.chromaticForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourColorableTotal.explicitEight' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying project modules with leanchecker --verbose.
+replaying Closure.Assembly
+replaying Closure.ActualIncidence
+replaying CleanTransport
+replaying CirclePorts
+replaying BlankAssignments
+replaying BalancedEscape
+replaying Closure.Carriers
+replaying Closure.CanonicalSelection
+replaying Closure.AuxiliaryPrograms
+replaying Closure.Audit.VerifiedConclusion
+replaying Closure.Audit.TargetScope
+replaying Closure.Audit.ScopeExamples
+replaying Closure.DoubleExclusions
+replaying Closure.DensePlan
+replaying Closure.CycleCore
+replaying Closure.ConnectedResidual
+replaying Closure.Colourful
+replaying Closure.Chains
+replaying Closure.FiveLinks
+replaying Closure.FirstTarget
+replaying Closure.FamilyWindows
+replaying Closure.FamilyPentagon
+replaying Closure.Explosion
+replaying Closure.DoublePlan
+replaying Closure.ListCore
+replaying Closure.LineRim
+replaying Closure.IncidenceTable
+replaying Closure.GraphFilling
+replaying Closure.FullPentagon
+replaying Closure.FullDirections
+replaying Closure.PentagonPlan
+replaying Closure.PentagonContacts
+replaying Closure.PartDensity
+replaying Closure.OptionDirections
+replaying Closure.MarkedPartial
+replaying Closure.ListPeeling
+replaying Closure.Residual
+replaying Closure.PureRim
+replaying Closure.PhysicalPins
+replaying Closure.PhysicalOptions
+replaying Closure.PhysicalNetwork
+replaying Closure.PentagonSelection
+replaying Closure.SparseGap
+replaying Closure.SingleFamily
+replaying Closure.SelectionNetwork
+replaying Closure.RimLists
+replaying Closure.RimContacts
+replaying Closure.ResidualPalette
+replaying Closure.WindowSelection
+replaying Closure.WindowOccupancy
+replaying Closure.Transversal
+replaying Closure.TerminalRoutes
+replaying Closure.SpokeGeometry
+replaying Closure.SparsePlan
+replaying DenseWindow
+replaying CriticalSelection
+replaying CriticalPrograms
+replaying CriticalGeneral
+replaying CriticalFamily
+replaying ContactSpacing
+replaying EightTotal
+replaying DoubleReinsertion
+replaying DoubleContacts
+replaying DoubleContactReduction
+replaying DisjointRims
+replaying DirectionSupport
+replaying General
+replaying FourColourScope
+replaying Forks
+replaying ForkSubstitution
+replaying FiveGroup
+replaying ExteriorKempe
+replaying LinkConcentration
+replaying KempeTransport
+replaying GroupedSlots
+replaying GroupBudget
+replaying GenuineLinks
+replaying GeneralEight
+replaying OddRimGap
+replaying NearDirections
+replaying MinimalFamily
+replaying MaximalKempe
+replaying MarkedRotations
+replaying LocalModel
+replaying PhysicalReadout
+replaying PhysicalDensity
+replaying PentagonSupport
+replaying PentagonIndices
+replaying PentagonDestination
+replaying Pentagon
+replaying Propagation
+replaying ProfileMotion
+replaying PreparedRims
+replaying PreparedGeneral
+replaying PortSelection
+replaying PhysicalSlots
+replaying Replacement
+replaying Reindex
+replaying RealizeCharts
+replaying RankedFrames
+replaying ProtectedTriangles
+replaying ProtectedGeneral
+replaying RotationCompanion
+replaying RotateBlank
+replaying RimRotation
+replaying RimModels
+replaying RimEscape
+replaying RetagRotation
+replaying Simultaneous
+replaying SharedRecolour
+replaying SharedPatterns
+replaying SelectedRim
+replaying SaturatedRing
+replaying RotationSupport
+replaying SubcubicDensity
+replaying SpokeTables.Shapes
+replaying SpokeTables.F55Row00
+replaying Slots
+replaying SingleInsertion
+replaying SimultaneousRims
+replaying UtilityMinor
+replaying TriangleRefill
+replaying TrianglePivot
+replaying TriangleIsolation
+replaying TriangleInsertion
+replaying SubfamilyMarks
+Replaying the audited endpoint and imported constants from an empty kernel environment.
+replaying FourColourScope with --fresh
+PASS: 126 modules, 241 distinct named axiom reports, one fresh endpoint replay.
+Both standard total-graph and explicit incidence conclusions use propext, Classical.choice and Quot.sound.

@@ -15,10 +15,10 @@ contact:
     given-names: Qian
     email: qianpeng@student.unimelb.edu.au
     orcid: "https://orcid.org/0009-0009-2486-2485"
-version: "1.0.0"
+version: "2.0.0"
 date-released: "2026-12-05"
-doi: "10.5281/zenodo.24837866"
-url: "https://doi.org/10.5281/zenodo.24837866"
+doi: "10.5281/zenodo.24847641"
+url: "https://doi.org/10.5281/zenodo.24847641"
 repository-code: "https://github.com/zxcipo753/four-colorable-total-coloring-d6"
 license: MIT
 keywords:
@@ -38,8 +38,8 @@ preferred-citation:
       orcid: "https://orcid.org/0009-0009-2486-2485"
       email: qianpeng@student.unimelb.edu.au
   year: 2026
-  version: "1.0.0"
-  doi: "10.5281/zenodo.24837866"
-  url: "https://doi.org/10.5281/zenodo.24837866"
+  version: "2.0.0"
+  doi: "10.5281/zenodo.24847641"
+  url: "https://doi.org/10.5281/zenodo.24847641"
   journal: Zenodo
   license: CC-BY-4.0

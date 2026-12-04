@@ -1,46 +1,49 @@
 # Total eight-coloring of four-colorable graphs of maximum degree at most six
 
-Peiwei Wu and Qian Peng (corresponding author, `qianpeng@student.unimelb.edu.au`). Version 1.0.0, 5 December 2026. [Cite the Zenodo version](https://doi.org/10.5281/zenodo.24837866).
+Peiwei Wu and Qian Peng (corresponding author, `qianpeng@student.unimelb.edu.au`). Version 2.0.0, 5 December 2026. [Cite this version](https://doi.org/10.5281/zenodo.24847641) · [All versions](https://doi.org/10.5281/zenodo.24837865).
 
-[Read the paper](four-colorable-total-coloring-d6.pdf) · [LaTeX source](four-colorable-total-coloring-d6.tex) · [Release and verification archive](https://github.com/zxcipo753/four-colorable-total-coloring-d6/releases/tag/v1.0.0)
+[Paper](four-colorable-total-coloring-d6.pdf) · [LaTeX source](four-colorable-total-coloring-d6.tex) · [Release archive](https://github.com/zxcipo753/four-colorable-total-coloring-d6/releases/tag/v2.0.0) · [Complete kernel transcript](verification/lean-replay.txt)
 
-## Result
+## Theorem
 
-If a finite simple graph admits a proper vertex four-coloring and has maximum degree at most six, its vertices and edges admit a proper total coloring with eight colors. The complete bipartite graph $K_{6,6}$ attains the bound. There is no embedding or density hypothesis.
+Every finite simple graph of maximum degree at most six with a proper vertex four-coloring has a total coloring with eight colors. The complete bipartite graph $K_{6,6}$ attains the bound.
 
-Section 3 identifies the entire companion cycle of a rim whose every preparation chord can carry the other active color. The companion can be fixed independently. Sections 4 and 5 treat the two possible ways a pentagon can send five spokes in each of two directions to pentagonal targets. Explicit recolorings exclude both configurations in a maximum partial coloring. Each remaining pentagon with excess degree sends five incidences to a longer rim, which supplies the required bound on every induced union of parts.
+The Lean theorem `FourColorableTotal.totalEight` concludes that the chromatic number of the total graph on vertices and unordered edges is at most eight. Its hypotheses use Mathlib's maximum degree and ordinary four-colorability. The same source gives the equivalent chromatic-number hypothesis and expands the conclusion into the three adjacency and incidence requirements. [Formal theorem and scope audit](formal/FourColourScope.lean) · [Total-graph definition and equivalence](foundation/lean/Closure/Audit/TargetScope.lean)
 
-## Verification
+## From rim rotations to the total graph
 
-The general graph theorem is proved in the paper. The new Lean replay checks the whole-component and simultaneous-choice lemmas, the cyclic index separation, the degree and slot counts, and the three normalized recolorings. The application of these lemmas to an arbitrary extremal scheme and the connection to the inherited marking construction are mathematical proofs in the manuscript. The previously formalized graph-level theorem in the foundation has an excluded-subdivision hypothesis.
+| Manuscript | Formal result |
+| --- | --- |
+| Lemma 3.1 | [Simultaneous clean anchors on all long rims](formal/SimultaneousRims.lean) |
+| Proposition 3.2 | [Elimination of protected triangular defects in a ranked scheme](formal/ProtectedGeneral.lean) |
+| Lemma 4.1 | [Physical support bound in a minimal incompatible family](formal/PentagonSupport.lean) |
+| Lemma 4.2 | [Shared-target augmentation](formal/SharedRecolour.lean) and [distinct-target augmentation and separation](formal/PentagonDestination.lean) |
+| Proposition 5.1 | [Density of every induced union in the actual conflict graph](formal/PhysicalDensity.lean) |
+| Theorem 1.1 | [Selection, marking and total-coloring construction](formal/GeneralEight.lean) |
 
-The finite verifier tests the printed table on 100 labeled distinct-target configurations and 40 labeled shared-target configurations. It keeps the exterior palette restrictions at every vertex. The rotation verifier exercises whole and partial odd-cycle squares. Run with Python 3.10 or later from the repository root.
+At a heptagonal receiver two incoming five-site groups with the same reverse terminal would need ten distinct sites. The three available terminals therefore absorb at most three groups. This is the tight case in the degree count. [Receiving-site proof](formal/GroupedSlots.lean)
+
+## Reproduce the verification
+
+Use Python 3.10 or later, Lean 4.35.0 and Mathlib at commit `56a005855ea17e0b0958f73ec801ae140b0a1679`. Place the Mathlib checkout beside the unpacked release or the repository. From the release root, run
 
 ```sh
-python3 -B verification/verify_forks.py
-python3 -B verification/verify_rotations.py
-python3 -B foundation/verify_marking.py
-python3 -B foundation/lean/Closure/verify_paths.py
+git clone https://github.com/leanprover-community/mathlib4.git ../mathlib4
+git -C ../mathlib4 checkout 56a005855ea17e0b0958f73ec801ae140b0a1679
+(cd ../mathlib4 && lake exe cache get)
+python3 -B verification/verify_lean.py ../mathlib4
 ```
 
-For Lean 4.35.0, use Mathlib commit `56a005855ea17e0b0958f73ec801ae140b0a1679`. With its toolchain available on PATH, the following commands rebuild the two new modules and the complete bundled combinatorial foundation, respectively, from source in fresh temporary directories.
+The driver verifies the frozen source digests, starts with an empty project object directory, elaborates every bundled Lean module and checks the reported axiom sets. It runs `leanchecker --verbose` on every project module, including its private declarations, and `leanchecker --fresh --verbose FourColourScope` on the endpoint with its imports. The release transcript records the individual module exits through the driver's success checks and every reported axiom set. [Frozen source manifest](verification/lean-sources.sha256) · [Reproduction driver](verification/verify_lean.py)
 
-```sh
-git clone https://github.com/leanprover-community/mathlib4.git
-git -C mathlib4 checkout 56a005855ea17e0b0958f73ec801ae140b0a1679
-(cd mathlib4 && lake exe cache get)
-python3 -B verification/verify_lean.py mathlib4
-python3 -B foundation/verify_lean.py mathlib4
-```
+The optional `--trace-lemmas` flag follows the constants appearing in the compiled proof bodies from `FourColorableTotal.totalEight` to every result in the table. [Recorded proof paths](verification/proof-paths.txt)
 
-The versioned new-module replay checks ten declarations and replays both compiled modules with `leanchecker`. The three recolorings use no axioms. [Kernel transcript](verification/lean-replay.txt) · [Finite checks](verification/finite-checks.txt)
+The replay covers 126 project modules, including the 119 in the import closure of the scope audit. There are 241 distinct named axiom reports across the release. The independent Python verifier checks the printed recolorings on 100 labeled distinct-target configurations and 40 labeled shared-target configurations. The rotation check also exercises partial and complete odd-cycle squares. Both checks run as part of the reproduction command.
 
-The `foundation/` directory carries the English manuscript, combinatorial Lean sources and Python verifiers from the planar construction. The planar embedding and Four Color Theorem packages in that separate release are not prerequisites for this proof. [Planar foundation v1.0.3](https://doi.org/10.5281/zenodo.24836232) · [Surface argument v1.0.0](https://doi.org/10.5281/zenodo.24837190)
-
-Build the paper using `tectonic four-colorable-total-coloring-d6.tex`.
+The `foundation/` directory contains the English manuscript and combinatorial verification sources of the planar construction. The general proof reuses these modules and parts of the authors' triangle-free verification package for spoke geometry, local color replacement and per-direction counting. Version 2.0.0 connects these arguments in the graph theorem above. Build the manuscript with `tectonic four-colorable-total-coloring-d6.tex`. [Planar foundation](https://doi.org/10.5281/zenodo.24836232) · [Surface argument](https://doi.org/10.5281/zenodo.24837190) · [Version 1.0.0](https://doi.org/10.5281/zenodo.24837866)
 
 ## Author contributions and use of AI
 
-Peiwei Wu and Qian Peng authored the underlying planar and surface constructions. The research brief posed the general four-colorable problem and singled out odd-cycle squares and Petersen spoke pairs. The authors' triangle-free working notes supplied the pentagon support argument and the distinct-target recoloring approach. Qian Peng handles correspondence. OpenAI Codex developed the simultaneous preparation and shared-target arguments, assembled the density proof, checked the finite certificates, and prepared the manuscript and verification package.
+Peiwei Wu and Qian Peng authored the underlying planar and surface constructions. The research brief posed the general four-colorable problem and singled out odd-cycle squares and Petersen spoke pairs. The authors' triangle-free working notes supplied the pentagon support argument and the distinct-target recoloring approach. Qian Peng handles correspondence. OpenAI Codex developed the simultaneous preparation and shared-target arguments, assembled the density proof, checked the finite certificates, and prepared the manuscript. For this version, OpenAI Codex formalized the general-graph deductions in Lean, integrated the authors' verification code and ran the kernel checks.
 
 The manuscript is released under CC BY 4.0. Verification code uses the MIT license.

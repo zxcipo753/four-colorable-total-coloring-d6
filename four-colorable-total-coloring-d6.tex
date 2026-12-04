@@ -1,7 +1,7 @@
 \documentclass[11pt]{article}
 \usepackage[T1]{fontenc}
 \usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,microtype}
-\usepackage[letterpaper,left=1.05in,right=1.05in,top=.9in,bottom=.92in]{geometry}
+\usepackage[letterpaper,left=1in,right=1in,top=.85in,bottom=.85in]{geometry}
 \usepackage[hidelinks]{hyperref}
 \hypersetup{pdftitle={Total eight-coloring of four-colorable graphs of maximum degree at most six},pdfauthor={Peiwei Wu and Qian Peng},pdfkeywords={total coloring, maximum degree six, four-colorable graphs, independent transversals}}
 \newtheorem{theorem}{Theorem}[section]
@@ -17,11 +17,11 @@
 \href{https://orcid.org/0009-0009-2486-2485}{Qian Peng}\thanks{Corresponding author, Qian Peng,
 \href{mailto:qianpeng@student.unimelb.edu.au}{\nolinkurl{qianpeng@student.unimelb.edu.au}}.
 ORCID identifiers are \href{https://orcid.org/0009-0008-3096-1669}{0009-0008-3096-1669} (Wu) and \href{https://orcid.org/0009-0009-2486-2485}{0009-0009-2486-2485} (Peng).}}
-\date{5 December 2026}
+\date{Version 2.0.0, 5 December 2026}
 \begin{document}
 \maketitle
 \begin{abstract}
-Every finite simple four-colorable graph of maximum degree at most six has a total coloring with eight colors. In an extremal partial edge-coloring, a cycle whose every distance-two chord can interfere with a Kempe exchange has all those chords on one other cycle. This permits simultaneous rotations even when the graph contains arbitrarily many odd-cycle squares. In the subsequent independent transversal argument, two perfect spoke matchings from a pentagon to pentagonal targets admit explicit augmentations. The remaining excess in the degree count can be assigned to longer cycles.
+Every finite simple four-colorable graph of maximum degree at most six has a total coloring with eight colors. In an extremal partial edge-coloring, a cycle whose every distance-two chord can interfere with a Kempe exchange has all those chords on one other cycle. This permits simultaneous rotations even when the graph contains arbitrarily many odd-cycle squares. In the subsequent independent transversal argument, two perfect spoke matchings from a pentagon to pentagonal targets admit explicit augmentations. The remaining excess in the degree count can be assigned to longer cycles. A Lean 4 formalization carries these arguments through to the chromatic number of the total graph.
 \end{abstract}
 \noindent\textbf{Keywords.} Total coloring, vertex four-coloring, maximum degree six, independent transversals.\\
 \textbf{MSC 2020.} 05C15, 05C70.
@@ -124,10 +124,14 @@ Take a ranked scheme minimizing the number of selected triangles. Four-colorabil
 \end{proof}
 
 \section*{Verification}
-Table~\ref{tab:cert} can be checked directly with the endpoint palettes in its proof. The source package checks the printed rows on all 100 labeled distinct-target layouts and all 40 labeled common-target layouts with a fixed cyclic labeling of the source and ordered spoke colors. It also contains the versioned foundation, executable checks of the rotation argument, and Lean proofs of selected combinatorial lemmas. The graph-level deductions in Sections~\ref{sec:clean}--\ref{sec:count} are proved in the text. The README gives the precise scope of the kernel checks for this version.
+The Lean statement of Theorem~\ref{thm:main} concludes that the total graph on \(V(G)\sqcup E(G)\), with unordered edges and the usual adjacency and incidence relations, has chromatic number at most eight. Its hypotheses are the maximum-degree bound and vertex four-colorability. An equivalent formulation supplies separate vertex and edge coloring functions and all three inequalities.
+
+In Lemma~\ref{lem:ready} the formal proof follows three consecutive distance-two chords \(x_0x_2,x_2x_4,x_4x_6\) onto a common companion. The chord \(x_0x_4\) is universally clean there. Once the companion is fixed, one of \(x_0x_2,x_2x_4\) stays clean on the original rim. The source triangle can still rotate freely in Proposition~\ref{prop:tri}. The kernel checks the physical support bound of Lemma~\ref{lem:support}, the substitution of the colors in Table~\ref{tab:cert} into the original graph, and the degree sum on every induced union in Proposition~\ref{prop:density}.
+
+The release rebuilds 126 frozen project modules with Lean~4.35.0 and records 241 distinct named axiom reports. Standalone \texttt{leanchecker} replays the modules and checks the final statement with its imports in an empty kernel environment. The main theorem depends on \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}. The manifest, complete transcript, and independent check of all 140 labeled spoke layouts accompany the sources at \href{https://doi.org/10.5281/zenodo.24847641}{doi:10.5281/zenodo.24847641}.
 
 \section*{Author contributions and use of AI}
-Peiwei Wu and Qian Peng authored the underlying planar and surface constructions. The research brief posed the general four-colorable problem and singled out odd-cycle squares and Petersen spoke pairs. The authors' triangle-free working notes supplied the pentagon support argument and the distinct-target recoloring approach. Qian Peng handles correspondence. OpenAI Codex developed the simultaneous preparation and shared-target arguments, assembled the density proof, checked the finite certificates, and prepared the manuscript and verification package.
+Peiwei Wu and Qian Peng authored the underlying planar and surface constructions. The research brief posed the general four-colorable problem and singled out odd-cycle squares and Petersen spoke pairs. The authors' triangle-free working notes supplied the pentagon support argument and the distinct-target recoloring approach. Qian Peng handles correspondence. OpenAI Codex developed the simultaneous preparation and shared-target arguments, assembled the density proof, checked the finite certificates, and prepared the manuscript. For this version, OpenAI Codex formalized the general-graph deductions in Lean, integrated the authors' verification code and ran the kernel checks.
 
 \begin{thebibliography}{9}\small\raggedright
 \bibitem{chang} Y.-L. Chang, F. Jing, G.-H. Wang and J.-C. Wu, Total-coloring of sparse graphs with maximum degree 6, \emph{Acta Math. Appl. Sin. Engl. Ser.} \textbf{37} (2021), 738--746. \href{https://doi.org/10.1007/s10255-021-1039-3}{doi:10.1007/s10255-021-1039-3}.
